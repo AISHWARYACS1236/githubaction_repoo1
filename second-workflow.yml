@@ -1,0 +1,27 @@
+
+name: Second Workflow - System Information
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  system-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print welcome message
+        run: echo "Welcome to GitHub Actions"
+
+      - name: Display current date
+        run: date
+
+      - name: Display current directory
+        run: pwd
+
+      - name: Display files
+        run: ls -la
+
+      - name: Display Ubuntu version
+        run: cat /etc/os-release
